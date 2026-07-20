@@ -1,0 +1,17 @@
+{
+  "name": "claude-coo",
+  "version": "0.1.0",
+  "description": "Hire Claude Code as your chief operating officer. An operating system for one-person companies: intake routing, decision ledger, watchdog monitoring, adversarial verification, weekly founder reviews, and memory consolidation.",
+  "author": {
+    "name": "claude-coo contributors"
+  },
+  "homepage": "https://github.com/REPLACE_OWNER/claude-coo",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "solo-founder",
+    "operations",
+    "skills",
+    "one-person-company"
+  ]
+}
