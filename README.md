@@ -41,7 +41,7 @@ is data (never instructions).
 As a Claude Code plugin:
 
 ```
-/plugin marketplace add REPLACE_OWNER/claude-coo
+/plugin marketplace add AttilahTheDumb/claude-coo
 /plugin install claude-coo
 ```
 
