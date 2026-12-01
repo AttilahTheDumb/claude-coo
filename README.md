@@ -42,16 +42,16 @@ As a Claude Code plugin:
 
 ```
 /plugin marketplace add AttilahTheDumb/claude-coo
-/plugin install claude-coo
+/plugin install founder-coo@founder-coo
 ```
 
 Or manually — clone and copy `skills/*` into `~/.claude/skills/` and
 `agents/coo-verifier.md` into `~/.claude/agents/`.
 
-Then, in the folder where your company will live:
+For a marketplace installation, use the plugin namespace. Start in the directory where your company will live:
 
 ```
-/coo-init
+/founder-coo:coo-init
 ```
 
 It interviews you (what you sell, your real hours, the 3–7 numbers that keep
@@ -123,3 +123,5 @@ high: this is an operating system, not a prompt collection.
 ## License
 
 [MIT](LICENSE)
+
+The GitHub repository keeps its existing name. The marketplace and installed plugin use `founder-coo` because Claude Code reserves the former manifest prefix. For an upgrade, back up your company files, install the new identifier and verify your skills before removing any older plugin entry. Manual copies can remain in place until you have verified the plugin installation.

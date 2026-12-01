@@ -1,6 +1,6 @@
 {
-  "name": "claude-coo",
-  "version": "0.1.0",
+  "name": "founder-coo",
+  "version": "0.1.1",
   "description": "Hire Claude Code as your chief operating officer. An operating system for one-person companies: intake routing, decision ledger, watchdog monitoring, adversarial verification, weekly founder reviews, and memory consolidation.",
   "author": {
     "name": "claude-coo contributors"
