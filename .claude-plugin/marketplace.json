@@ -1,13 +1,16 @@
 {
-  "name": "claude-coo",
+  "name": "founder-coo",
   "owner": {
     "name": "claude-coo contributors"
   },
   "plugins": [
     {
-      "name": "claude-coo",
+      "name": "founder-coo",
       "source": "./",
       "description": "Hire Claude Code as your chief operating officer. An operating system for one-person companies."
     }
-  ]
+  ],
+  "metadata": {
+    "description": "Founder-governed operations skills for one-person companies."
+  }
 }
